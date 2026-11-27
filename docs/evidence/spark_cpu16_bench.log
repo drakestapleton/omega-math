@@ -1,0 +1,48 @@
+=== BINARY SIZES ===
+omega-math (static AArch64 ELF, pure OM-2): 65380 bytes
+baseline_c (gcc -O3 dynamic ELF, libc):     71688 bytes
+python3 (Python 3.12.3):             7845048 bytes (+ libpython/stdlib)
+
+=== 1. FIBONACCI LADDER (CPU 16) ===
+BENCH|omega_fib_1000000|wall=0.05s|user=0.05s|sys=0.00s|maxrss=1640KB
+BENCH|c_o3_fib_1000000|wall=0.02s|user=0.02s|sys=0.00s|maxrss=2220KB
+BENCH|python3_fib_1000000|wall=0.09s|user=0.08s|sys=0.00s|maxrss=15516KB
+BENCH|omega_fib_10000000|wall=0.56s|user=0.56s|sys=0.00s|maxrss=7360KB
+BENCH|c_o3_fib_10000000|wall=0.19s|user=0.19s|sys=0.00s|maxrss=8624KB
+BENCH|python3_fib_10000000|wall=1.95s|user=1.94s|sys=0.01s|maxrss=25600KB
+BENCH|omega_fib_100000000|wall=10.25s|user=10.21s|sys=0.02s|maxrss=100960KB
+BENCH|c_o3_fib_100000000|wall=3.48s|user=3.44s|sys=0.03s|maxrss=102224KB
+BENCH|python3_fib_compute_only_100000000|wall=45.40s|user=45.24s|sys=0.13s|maxrss=69364KB
+
+=== 2. HIGH-PRECISION PI LADDER (CPU 16) ===
+BENCH|omega_pi_10000|wall=0.05s|user=0.05s|sys=0.00s|maxrss=1624KB
+BENCH|python3_chud_pi_10000|wall=0.01s|user=0.01s|sys=0.00s|maxrss=14952KB
+BENCH|omega_pi_100000|wall=0.84s|user=0.84s|sys=0.00s|maxrss=1760KB
+BENCH|python3_chud_pi_100000|wall=0.18s|user=0.16s|sys=0.02s|maxrss=16348KB
+BENCH|omega_pi_1000000|wall=10.02s|user=10.00s|sys=0.02s|maxrss=16000KB
+BENCH|python3_chud_pi_1000000|wall=6.48s|user=6.43s|sys=0.03s|maxrss=34888KB
+
+=== 3. HIGH-PRECISION EULER e LADDER (CPU 16) ===
+BENCH|omega_euler_10000|wall=0.03s|user=0.02s|sys=0.00s|maxrss=1632KB
+BENCH|python3_bs_euler_10000|wall=0.01s|user=0.01s|sys=0.00s|maxrss=14816KB
+BENCH|omega_euler_100000|wall=0.33s|user=0.33s|sys=0.00s|maxrss=1640KB
+BENCH|python3_bs_euler_100000|wall=0.09s|user=0.07s|sys=0.01s|maxrss=15776KB
+BENCH|omega_euler_1000000|wall=3.61s|user=3.59s|sys=0.01s|maxrss=13920KB
+BENCH|python3_bs_euler_1000000|wall=2.08s|user=2.06s|sys=0.02s|maxrss=24960KB
+
+=== 4. YANG-MILLS 28-SLICE OUTWARD-ROUNDED INTERVAL SWEEP (CPU 16) ===
+BENCH|omega_yang_mills_28|wall=0.63s|user=0.63s|sys=0.00s|maxrss=1640KB
+BENCH|c_o3_yang_mills_28|wall=0.02s|user=0.02s|sys=0.00s|maxrss=1640KB
+BENCH|python3_yang_mills_28|wall=8.06s|user=8.06s|sys=0.00s|maxrss=10680KB
+
+=== 5. LEGENDARY MILESTONE: F(1,000,000,000) (208,987,640 DIGITS) ON CPU 16 ===
+ENGINE=fib
+ALGORITHM=fast_doubling_3prime_montgomery_ntt
+N=1000000000
+DIGITS=208987640
+FIRST50=79523178745546834678293851961971481892555421852343
+LAST50=68296198982902073319952559425703172326981560546875
+MOD_1E9P7=21
+MOD_998244353=990450892
+SHA256=ee790ff513e4d66ccf5e59c355c696a323dfd968e30f63d1466fd2fdf68f270f
+BENCH|omega_fib_1000000000|wall=107.35s|user=106.92s|sys=0.28s|maxrss=567040KB
