@@ -74,11 +74,11 @@ Standalone zero-Mathlib [`experiments/phase8_analytic_nt/OmegaPhase8ExactLaw.lea
 ## Sibling Standalone Public Math & Proof-AI Repositories
 
 Every mathematical track discovered under [`omega-principia`](https://github.com/drakestapleton/omega-principia) also ships in its own dedicated standalone repository:
-- **[`omega-fmm`](https://github.com/drakestapleton/omega-fmm):** 71 live-unbeaten Lille FMM schemes (`-3,336` mults), `fmm-schema.json`, `<9,16,32:2676>`, `<9,16,19:1674>`, uncharted `n=6` strict-ternary atlas, and `0-ULP` FP64-on-BF16 Eisenstein-RNS bridge (43 Zenodo DOIs).
-- **[`omega-qecc`](https://github.com/drakestapleton/omega-qecc):** 162 live-unbeaten `codetables.de` QECC world records (`d=5..18`), Magma/GF(4)/OM-2 verifiers, and hardware-aware 2D qLDPC codes (`BB(15x6)`, `BB(18x6)`, `BB(12x9)`) (24 Zenodo DOIs).
-- **[`omega-combinatorics`](https://github.com/drakestapleton/omega-combinatorics):** Legendre Pair `l=195` (`H_392`), Butson Hadamard `BH(46,6)`/`BH(74,6)`/`BH(122,6)` + new non-Kronecker 2-circulant `BH(130,6)`/`BH(182,6)` (72 Zenodo DOIs).
-- **[`omega-atsp`](https://github.com/drakestapleton/omega-atsp):** Exact `n <= 64` Asymmetric Traveling Salesman solver & public TSPLIB95 exact optima (`10.5281/zenodo.24860366`).
-- **[`omega-proof-ai`](https://github.com/drakestapleton/omega-proof-ai):** Proof-Grounded Math & Code AI uniting BCG-TR live compiler/Lean-4 decoding (`10.5281/zenodo.24755073`) and the 3-repo Lean 4 proof-understanding suite (`omega-riemann`, `omega-navier-stokes`, `vpvnp_proof_understanding`).
+- [`omega-fmm`](https://github.com/drakestapleton/omega-fmm) — 71 live-unbeaten Lille FMM schemes (`-3,336` mults), `fmm-schema.json`, `<9,16,32:2676>`, `<9,16,19:1674>`, uncharted `n=6` strict-ternary atlas, and `0-ULP` FP64-on-BF16 Eisenstein-RNS bridge (43 Zenodo DOIs).
+- [`omega-qecc`](https://github.com/drakestapleton/omega-qecc) — 162 live-unbeaten `codetables.de` QECC world records (`d=5..18`), Magma/GF(4)/OM-2 verifiers, and hardware-aware 2D qLDPC codes (`BB(15x6)`, `BB(18x6)`, `BB(12x9)`) (24 Zenodo DOIs).
+- [`omega-combinatorics`](https://github.com/drakestapleton/omega-combinatorics) — Legendre Pair `l=195` (`H_392`), Butson Hadamard `BH(46,6)`/`BH(74,6)`/`BH(122,6)` + new non-Kronecker 2-circulant `BH(130,6)`/`BH(182,6)` (72 Zenodo DOIs).
+- [`omega-atsp`](https://github.com/drakestapleton/omega-atsp) — Exact `n <= 64` Asymmetric Traveling Salesman solver & public TSPLIB95 exact optima (`10.5281/zenodo.24860366`).
+- [`omega-proof-ai`](https://github.com/drakestapleton/omega-proof-ai) — Proof-Grounded Math & Code AI uniting BCG-TR live compiler/Lean-4 decoding (`10.5281/zenodo.24755073`) and the 3-repo Lean 4 proof-understanding suite (`omega-riemann`, `omega-navier-stokes`, `vpvnp_proof_understanding`).
 
 ---
 
