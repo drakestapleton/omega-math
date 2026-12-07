@@ -1,22 +1,21 @@
 #!/usr/bin/env sh
 # SPDX-License-Identifier: Apache-2.0
 # bench_math.sh: Reproducible head-to-head benchmark & oracle verification suite on DGX Spark CPU 16.
-# Compares Pure Seeded Omega (OM-2, zero C / zero GMP / zero heap) vs Python 3.12 vs C11 (gcc -O3, no GMP).
+# Compares Pure Seeded Omega (OM-2, zero C / zero GMP / zero heap) vs Python 3.12.
+# Note: legacy C11 baseline_c.c was retired for 100% Zero-GCC purity; historical Spark CPU 16 C11 numbers
+# remain archived in docs/evidence/spark_cpu16_bench.log.
 set -eu
 
 ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
 CPU="${CPU:-16}"
 OMEGA_BIN="$ROOT/bin/omega-math"
-C_BIN="$ROOT/build/baseline_c"
 
 if [ ! -x "$OMEGA_BIN" ]; then
     sh "$ROOT/build.sh" a64linux
 fi
 
-gcc -O3 -std=c11 -Wall -Wextra "$ROOT/bench/baseline_c.c" -o "$C_BIN"
 echo "=== BINARY SIZES ==="
 echo "omega-math (static AArch64 ELF, pure OM-2): $(wc -c < "$OMEGA_BIN" | tr -d ' ') bytes"
-echo "baseline_c (gcc -O3 dynamic ELF, libc):     $(wc -c < "$C_BIN" | tr -d ' ') bytes"
 echo "python3 ($(python3 --version)):             $(wc -c < "$(command -v python3)" | tr -d ' ') bytes (+ libpython/stdlib)"
 
 run_timed() {
@@ -29,7 +28,6 @@ echo ""
 echo "=== 1. FIBONACCI LADDER (CPU $CPU) ==="
 for N in 1000000 10000000 100000000; do
     run_timed "omega_fib_$N" "$OMEGA_BIN" fib "$N" >/dev/null
-    run_timed "c_o3_fib_$N" "$C_BIN" fib "$N" >/dev/null
     if [ "$N" -le 10000000 ]; then
         run_timed "python3_fib_$N" python3 -c "
 import sys, hashlib
@@ -116,7 +114,6 @@ done
 echo ""
 echo "=== 4. YANG-MILLS 28-SLICE OUTWARD-ROUNDED INTERVAL SWEEP (CPU $CPU) ==="
 run_timed "omega_yang_mills_28" "$OMEGA_BIN" yang-mills >/dev/null
-run_timed "c_o3_yang_mills_28" "$C_BIN" yang-mills >/dev/null
 run_timed "python3_yang_mills_28" python3 -c "
 YM_Q = 1073741824; YM_S = 268435456
 def flr(n, d): return n // d
