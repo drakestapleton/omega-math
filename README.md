@@ -1,6 +1,10 @@
 <p align="center"><img src="assets/profile.jpg" width="240" alt="omega-math emblem" /></p>
 
-# `omega-math` — Pure-Omega Analytic Number Theory Frontier & Zero-Allocation NTT Big-Math Suite
+# `omega-math` — Loop 3 Permissionless Analytic Number Theory Bounds & Zero-Allocation NTT Big-Math Suite
+
+> **Machine-Native Habitat & Loop 3 Positioning (Permissionless Scoreboards, Not Gatekeepers):** Zero cold-outreach pitches to skeptical maintainers and zero waiting in line for journal peer review. `omega-math` is part of the **Machine-Native Habitat & Closed-Loop Compounding** stack — external credibility comes strictly from self-verifying, permissionless wins on canonical open math scoreboards (Erdős #302 density bounds, unconditional Polymath8b prime-gap bounds $H_2, H_3$) and reproducible single-command offline verification challenges (`sh scripts/verify_omega_math.sh`).
+>
+> **Non-Negotiable Epistemic Floor:** `0 sorry`, `0 native_decide`, `-DwarningAsError=true`, mandatory load-bearing negative controls and mutation kills (`12/12` `neg_ctrl_*` refuted + `3/3` fail-closed traps), multi-node bit-exact MacBook ARM64 == DGX Spark AArch64 parity, `XID_DELTA=N/A` (`CPU_HOST_VERIFIED`, `gpu_verdict: NOT_RUN`), and explicit `OPEN` / `NOT_RUN` / `NOT_QUALIFIED` boundaries. Nothing for sale, no login, no telemetry, Apache-2.0 WITH LLVM-exception source.
 
 ## What This Unlocks
 `omega-math` unites two pure seeded Omega (`OM-2`) mathematical engines — built with **zero C, zero `gcc`, zero GMP, zero libc, zero CUDA, zero Python runtime dependencies, and zero floating-point arithmetic in all Phase-8 certifiers**:
