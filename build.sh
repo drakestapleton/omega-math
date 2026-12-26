@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # Build omega-math from pure seeded Omega (OM-2) on Linux AArch64 (Spark) or macOS ARM64.
 set -eu
 

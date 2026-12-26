@@ -4,7 +4,7 @@
 
 > **Machine-Native Habitat & Loop 3 Positioning (Permissionless Scoreboards, Not Gatekeepers):** Zero cold-outreach pitches to skeptical maintainers and zero waiting in line for journal peer review. `omega-math` is part of the **Machine-Native Habitat & Closed-Loop Compounding** stack — external credibility comes strictly from self-verifying, permissionless wins on canonical open math scoreboards (Erdős #302 density bounds, unconditional Polymath8b prime-gap bounds $H_2, H_3$) and reproducible single-command offline verification challenges (`sh scripts/verify_omega_math.sh`).
 >
-> **Non-Negotiable Epistemic Floor:** `0 sorry`, `0 native_decide`, `-DwarningAsError=true`, mandatory load-bearing negative controls and mutation kills (`12/12` `neg_ctrl_*` refuted + `3/3` fail-closed traps), multi-node bit-exact MacBook ARM64 == DGX Spark AArch64 parity, `XID_DELTA=N/A` (`CPU_HOST_VERIFIED`, `gpu_verdict: NOT_RUN`), and explicit `OPEN` / `NOT_RUN` / `NOT_QUALIFIED` boundaries. Nothing for sale, no login, no telemetry, Apache-2.0 WITH LLVM-exception source.
+> **Non-Negotiable Epistemic Floor:** `0 sorry`, `0 native_decide`, `-DwarningAsError=true`, mandatory load-bearing negative controls and mutation kills (`12/12` `neg_ctrl_*` refuted + `3/3` fail-closed traps), multi-node bit-exact MacBook ARM64 == DGX Spark AArch64 parity, `XID_DELTA=N/A` (`CPU_HOST_VERIFIED`, `gpu_verdict: NOT_RUN`), and explicit `OPEN` / `NOT_RUN` / `NOT_QUALIFIED` boundaries. Nothing for sale, no login, no telemetry, [MIT License](LICENSE) source.
 
 ## What This Unlocks
 `omega-math` unites two pure seeded Omega (`OM-2`) mathematical engines — built with **zero C, zero `gcc`, zero GMP, zero libc, zero CUDA, zero Python runtime dependencies, and zero floating-point arithmetic in all Phase-8 certifiers**:
@@ -19,7 +19,7 @@
 2. **63.85 KiB Zero-Allocation NTT Big-Math & Lattice Physics CLI (`src/`):**
    - Single static Linux AArch64 ELF (**`65,380 B`**, `not a dynamic executable`, zero `malloc`/`free`) running **`F(1,000,000,000)` (`208,987,640` digits)** in `107.35 s` (`F(10^8)` `4.43x` faster than Python 3.12), **1,000,000 exact digits of $\pi$** (`10.02 s`, `15.6 MiB` RAM) and **$e$** (`3.61 s`, `13.6 MiB` RAM), and a pure-integer outward-rounded 4D $SU(2)$ **Yang–Mills strong-coupling interval solver** (`CPU_VERIFIED_INTERVAL_MODEL`).
 
-> **Zero ask & Honest Scope:** Nothing for sale, no login, no telemetry, Apache-2.0 WITH LLVM-exception source. All open conjectures (exact Erdős #302 density, Twin Primes $H_1 = 2$, Clay Millennium continuum Yang–Mills) remain explicitly open. Classical Bombieri–Vinogradov ($\vartheta = 1/2$) and Maynard–Tao sieve positivity are cited as established analytic inputs; every numerical, combinatorial, and algebraic bound below is verified offline by zero-float pure-OM-2 binaries, standalone exact-rational Python double-checkers, and Lean 4 formal proofs.
+> **Zero ask & Honest Scope:** Nothing for sale, no login, no telemetry, [MIT License](LICENSE) source. All open conjectures (exact Erdős #302 density, Twin Primes $H_1 = 2$, Clay Millennium continuum Yang–Mills) remain explicitly open. Classical Bombieri–Vinogradov ($\vartheta = 1/2$) and Maynard–Tao sieve positivity are cited as established analytic inputs; every numerical, combinatorial, and algebraic bound below is verified offline by zero-float pure-OM-2 binaries, standalone exact-rational Python double-checkers, and Lean 4 formal proofs.
 
 ---
 
@@ -30,7 +30,7 @@ sh scripts/verify_omega_math.sh
 ```
 
 This runs end-to-end verification in ~15 seconds:
-1. Canonical `Apache-2.0 WITH LLVM-exception` `LICENSE` digest (`c4cdd93a...`), zero `.c`/`.h`/`.cu` files, and bespoke assets.
+1. [MIT License](LICENSE), zero `.c`/`.h`/`.cu` files, and bespoke assets.
 2. Native build & `selftest` of `omega-math` plus `3/3` fail-closed traps (`test-overflow`, `test-bad-interval`, `fib 1000000001`).
 3. `omega-inspector scan --strict` (`CLEAN`) on all three Phase-7/8 analytic NT `.om` certifiers.
 4. Live zero-float pure-OM-2 execution of `prime_gaps_phase8_h2_h3.om` with bit-exact SHA-256 verification (`577c85ba...`).
@@ -94,4 +94,4 @@ Every mathematical track discovered under [`omega-principia`](https://github.com
 
 ## License & Author
 - **Author:** M. Drake Stapleton (ORCID [0009-0002-6890-7111](https://orcid.org/0009-0002-6890-7111))
-- **License:** `Apache-2.0 WITH LLVM-exception` (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
+- **License:** MIT License (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).

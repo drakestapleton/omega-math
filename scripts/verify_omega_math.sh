@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # Standalone 1-command offline verifier for omega-math (NTT Big-Math + Phase-7/8 Analytic NT)
 set -eu
 
@@ -8,7 +8,7 @@ cd "$ROOT"
 
 echo "=== [1/7] License, Zero-C Purity, Private-Path & Bespoke Art Check ==="
 LIC_SHA="$(shasum -a 256 LICENSE | awk '{print $1}')"
-if [ "$LIC_SHA" != "c4cdd93ac70fe25b664c71dff5380032ad3d6b0b4474c43ad4d0edf7c7881fb2" ]; then
+if [ "$LIC_SHA" != "610fb442aefb71c9272d5b4b2cf484107e033c31d0c9fb7607cb2ec59e97f6cb" ]; then
   echo "FAIL: unexpected LICENSE SHA-256: $LIC_SHA" >&2
   exit 1
 fi

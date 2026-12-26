@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # bench_math.sh: Reproducible head-to-head benchmark & oracle verification suite on DGX Spark CPU 16.
 # Compares Pure Seeded Omega (OM-2, zero C / zero GMP / zero heap) vs Python 3.12.
 # Note: legacy C11 baseline_c.c was retired for 100% Zero-GCC purity; historical Spark CPU 16 C11 numbers
